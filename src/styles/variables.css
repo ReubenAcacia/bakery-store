@@ -1,0 +1,31 @@
+:root {
+  /* Colors */
+  --color-primary: #4a3728; /* Deep Brown */
+  --color-secondary: #8a9a5b; /* Warm Sage */
+  --color-accent: #c2a382; /* Muted Gold/Tan */
+  --color-bg: #fdf5e6; /* Old Lace/Cream */
+  --color-bg-alt: #f5eedf; /* Slightly darker cream */
+  --color-text: #2c2c2c; /* Soft Black */
+  --color-text-light: #6b6b6b; /* Grey for secondary text */
+  --color-white: #ffffff;
+
+  /* Fonts */
+  --font-serif: 'Playfair Display', serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 2rem;
+  --spacing-lg: 4rem;
+  --spacing-xl: 6rem;
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+}
